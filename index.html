@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Buscador de CEP</h1>
+
+    <div class="busca">
+      <input type="text" id="cep" placeholder="Digite o CEP (ex: 89251000)" maxlength="9">
+      <button id="btnBuscar">Buscar</button>
+    </div>
+
+    <p id="mensagem"></p>
+
+    <div id="resultado" class="resultado" hidden>
+      <p><strong>CEP:</strong> <span id="rCep"></span></p>
+      <p><strong>Rua:</strong> <span id="rLogradouro"></span></p>
+      <p><strong>Bairro:</strong> <span id="rBairro"></span></p>
+      <p><strong>Cidade:</strong> <span id="rCidade"></span></p>
+      <p><strong>Estado:</strong> <span id="rEstado"></span></p>
+      <button id="btnCopiar" class="secundario">Copiar endereço</button>
+    </div>
+
+    <hr>
+
+    <h2>Não sabe o CEP?</h2>
+    <div class="busca-endereco">
+      <input type="text" id="uf" placeholder="UF (ex: SC)" maxlength="2">
+      <input type="text" id="cidade" placeholder="Cidade (ex: Jaraguá do Sul)">
+      <input type="text" id="rua" placeholder="Rua (mínimo 3 letras)">
+      <button id="btnBuscarEndereco">Buscar CEP pelo endereço</button>
+    </div>
+
+    <p id="mensagemEndereco"></p>
+    <ul id="listaEnderecos" class="lista"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
